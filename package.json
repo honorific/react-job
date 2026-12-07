@@ -1,6 +1,6 @@
 {
   "name": "react-job",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "Sequential job queue for React/Next.js with optional transactional rollback.",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
